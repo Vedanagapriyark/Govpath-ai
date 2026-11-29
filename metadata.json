@@ -1,0 +1,6 @@
+{
+  "name": "GovPath AI",
+  "description": "Complete full-stack government examination discovery, eligibility analysis, step-by-step application guidance, and AI assistant platform for India across all 28 states and 8 Union Territories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
