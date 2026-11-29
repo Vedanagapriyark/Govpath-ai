@@ -1,4 +1,5 @@
 # GovPath AI — Indian Government Examination Guidance Platform
+link: https://govpath-ai.ai.studio/
 
 GovPath AI is a full-stack web platform designed to help Indian citizens discover government examinations across **All India**, all **28 States**, and all **8 Union Territories**, evaluate eligibility with category-based age relaxations, follow step-by-step official portal application guides, and ask questions through a multilingual Gemini AI assistant.
 
@@ -64,3 +65,6 @@ npm run build
 # Start production server on port 3000
 NODE_ENV=production npm start
 ```
+
+
+link: https://govpath-ai.ai.studio/
